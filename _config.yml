@@ -1,0 +1,6 @@
+title: Fee and Reward Calculators
+url: "https://goatwelldon3.github.io"
+baseurl: "/reward-math-2027"
+exclude:
+  - README.md
+  - test_examples.py
